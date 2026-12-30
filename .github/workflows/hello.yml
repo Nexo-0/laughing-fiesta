@@ -1,4 +1,3 @@
-
 name: Hello World
 
 on:
@@ -7,7 +6,6 @@ on:
 jobs:
   hello:
     runs-on: ubuntu-latest
-
     steps:
       - name: Print Hello World
         run: echo "Hello World!"
